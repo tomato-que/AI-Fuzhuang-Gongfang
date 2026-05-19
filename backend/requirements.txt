@@ -1,0 +1,40 @@
+# ============================================================
+# menswear-ai-studio 后端依赖
+# Python 3.11+
+# ============================================================
+
+# Web 框架
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.19
+
+# 数据库
+sqlalchemy==2.0.36
+psycopg2-binary==2.9.10
+
+# 消息队列
+celery==5.4.0
+redis==5.2.1
+
+# 对象存储
+minio==7.2.12
+
+# 图片处理
+Pillow==11.1.0
+
+# 配置和加密
+python-dotenv==1.0.1
+bcrypt==4.2.1
+python-jose[cryptography]==3.3.0
+
+# HTTP 客户端（用于调用 ComfyUI 和第三方 API）
+httpx==0.28.1
+
+# AI Provider SDK（按需安装，未安装时对应 Provider 会返回友好错误）
+openai==1.82.0
+google-generativeai==0.8.5
+replicate==1.0.4
+
+# 开发工具
+pytest==8.3.4
+pytest-asyncio==0.25.0

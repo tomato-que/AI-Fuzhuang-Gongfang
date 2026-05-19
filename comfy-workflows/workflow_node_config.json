@@ -1,0 +1,26 @@
+{
+  "_说明": "节点 ID 映射。修改此文件匹配你 ComfyUI 中导出的 workflow，无需改代码。"
+, "_使用方式": "在 ComfyUI 中导出 workflow JSON，找到各节点的 ID，填入下方对应项即可。",
+
+  "checkpoint": "1",
+  "positive_prompt": "2",
+  "negative_prompt": "3",
+  "load_image": "4",
+  "latent": "5",
+  "vae_encode": "6",
+  "sampler": "7",
+  "vae_decode": "8",
+  "save_image": "9",
+
+  "_节点说明": {
+    "checkpoint": "CheckpointLoaderSimple — 加载 SD 模型",
+    "positive_prompt": "CLIPTextEncode (正向) — 正向提示词编码",
+    "negative_prompt": "CLIPTextEncode (负向) — 负向提示词编码",
+    "load_image": "LoadImage — 加载输入服装图片（图生图模式）",
+    "latent": "EmptyLatentImage — 空潜空间（文生图模式）",
+    "vae_encode": "VAEEncode — 图片编码为潜空间（图生图模式）",
+    "sampler": "KSampler — 采样器（核心生成节点）",
+    "vae_decode": "VAEDecode — 潜空间解码为图片",
+    "save_image": "SaveImage — 保存输出图片"
+  }
+}
